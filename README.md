@@ -2,6 +2,12 @@
 
 SecureCheck Frontend is the user-facing dashboard for the SecureCheck cybersecurity platform. It helps users authenticate, run domain scans, review security findings, monitor scan history, and compare report trends in a clean and modern interface.
 
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Recharts](https://img.shields.io/badge/Recharts-22B5BF?style=for-the-badge&logoColor=white)
+
 ## What it does
 
 - User signup and login experience
