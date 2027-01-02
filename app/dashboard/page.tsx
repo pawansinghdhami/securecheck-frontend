@@ -73,7 +73,7 @@ export default function DashboardPage() {
 
       try {
         const response = await fetch(
-          "http://localhost:8000/dashboard",
+          "/api/dashboard",
           { credentials: "include" }
         );
 

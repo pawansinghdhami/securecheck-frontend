@@ -29,7 +29,7 @@ export default function HistoryPage() {
 
     try {
       const response = await fetch(
-        `http://127.0.0.1:8000/scans/${encodeURIComponent(domain)}`
+        `/api/scans/${encodeURIComponent(domain)}`
       );
 
       if (!response.ok) {

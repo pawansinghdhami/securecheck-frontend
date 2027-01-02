@@ -83,7 +83,7 @@ export default function ScanDetailsPage({
         const { id } = await params;
 
         const response = await fetch(
-          `http://127.0.0.1:8000/scans/id/${id}`
+          `/api/scans/id/${id}`
         );
 
         if (!response.ok) {
@@ -117,7 +117,7 @@ export default function ScanDetailsPage({
 
   try {
     const response = await fetch(
-      `http://127.0.0.1:8000/scans/id/${scan.id}/compare`
+      `/api/scans/id/${scan.id}/compare`
     );
 
     if (!response.ok) {
