@@ -19,7 +19,7 @@ async function startScan() {
 
   try {
     const response = await fetch(
-      `http://127.0.0.1:8000/scan?domain=${encodeURIComponent(domain)}`,
+      `/api/scan?domain=${encodeURIComponent(domain)}`,
       {
         method: "POST",
       }
